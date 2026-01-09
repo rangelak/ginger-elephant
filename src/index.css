@@ -41,14 +41,16 @@ h1 {
 }
 
 .elephant-container {
-  transform: scale(var(--scale, 1));
-  transform-origin: center center;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
 
 .elephant {
   position: relative;
+  width: 160px;
+  height: 168px;
+  transform: scale(var(--scale, 1));
+  transform-origin: center center;
   animation: dance 0.5s ease-in-out infinite;
   transition: filter 0.1s;
 }

@@ -245,11 +245,10 @@ export default function App() {
         <div className="shadow"></div>
         <div
           className="elephant-container"
-          style={{ '--scale': scale }}
           onClick={handleTouch}
           onTouchStart={handleTouch}
         >
-          <div className={`elephant ${isExcited ? 'excited' : ''}`}>
+          <div className={`elephant ${isExcited ? 'excited' : ''}`} style={{ '--scale': scale }}>
             <PixelGrid grid={elephantBody} pixelSize={pixelSize} />
 
             <div className="trunk" style={{ position: 'absolute', left: `${7 * pixelSize}px`, top: `${10 * pixelSize}px` }}>
